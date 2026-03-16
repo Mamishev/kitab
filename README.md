@@ -1,6 +1,10 @@
 # КИТАБ АЛ-ЛОКАЛХОСТ
 ### (Книга Великого Развёртывания)
+![PHP](https://img.shields.io/badge/PHP-7.4-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
 
+---
 ## ПРЕДДВЕРИЕ: Свиток Истинных Имён (Глоссарий для неискушённых)
 
 Дабы путник, случайно нашедший эти письмена в песках сети, не лишился рассудка, надлежит прояснить суть вещей:
